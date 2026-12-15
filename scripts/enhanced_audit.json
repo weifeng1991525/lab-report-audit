@@ -1,0 +1,134 @@
+{
+ "root": "E:\\deepseek h\\OLR1 PPAR 卵巢癌顺铂耐药 实验检测报告包",
+ "checks": {
+  "E1_docx占位符": {
+   "status": "ok",
+   "docx_scanned": 62,
+   "hits": 0
+  },
+  "E2_xlsx垃圾值": {
+   "status": "ok",
+   "xlsx_scanned": 46,
+   "junk_cells": 0
+  },
+  "E3_qPCR复孔": {
+   "status": "ok",
+   "qpcr_workbooks": 8,
+   "sheets_checked": 5,
+   "below_3": 0
+  },
+  "E4_n一致性": {
+   "status": "ok",
+   "mismatches": 0,
+   "skipped_groups": 0
+  },
+  "E5_FCS事件数": {
+   "status": "ok",
+   "fcs_total": 18,
+   "bad": 0,
+   "tot_iqr": [
+    150000,
+    150000
+   ],
+   "tot_min": 150000,
+   "tot_max": 150000
+  },
+  "E6_pzfx完整性": {
+   "status": "ok",
+   "pzfx_total": 26,
+   "bad": 0
+  },
+  "E7_图清单对账": {
+   "status": "ok",
+   "rows_checked": 29,
+   "unresolved": 2
+  },
+  "E8_图像预筛": {
+   "status": "ok",
+   "image_counts": {
+    "qPCR曲线": 20,
+    "载体图谱": 6,
+    "Sanger色谱": 24,
+    "流式圈门图": 32,
+    "流式组图": 16
+   },
+   "image_total": 98,
+   "flagged": 6,
+   "flag_list": [
+    {
+     "file": "04 OLR1过表达对顺铂耐药、克隆存活能力的影响\\00 载体构建报告\\01 GV341-OLR1 过表达载体\\03 载体图谱.png",
+     "class": "载体图谱",
+     "size": "536x417",
+     "dpi": 0,
+     "flags": [
+      "宽度536px<800"
+     ]
+    },
+    {
+     "file": "05 OLR1敲低对顺铂诱导凋亡及迁移侵袭能力的影响\\00 载体构建报告\\01 GV112-shOLR1 敲低载体\\03 载体图谱.png",
+     "class": "载体图谱",
+     "size": "478x413",
+     "dpi": 0,
+     "flags": [
+      "宽度478px<800"
+     ]
+    },
+    {
+     "file": "06 OLR1过表达诱导脂滴积累与脂肪酸氧化活性升高\\00 载体构建报告\\01 OLR1-过表达载体\\03 载体图谱.png",
+     "class": "载体图谱",
+     "size": "536x417",
+     "dpi": 0,
+     "flags": [
+      "宽度536px<800"
+     ]
+    },
+    {
+     "file": "08 OLR1过表达上调脂肪酸代谢关键酶及胞内ATP水平\\00 载体构建报告\\01 OLR1-过表达载体\\03 载体图谱.png",
+     "class": "载体图谱",
+     "size": "536x417",
+     "dpi": 0,
+     "flags": [
+      "宽度536px<800"
+     ]
+    },
+    {
+     "file": "09 OLR1与PPAR的相互作用及PPRE转录活性激活\\00 载体构建报告\\01 PPRE-luc 报告基因载体\\03 载体图谱.png",
+     "class": "载体图谱",
+     "size": "547x584",
+     "dpi": 71.9836,
+     "flags": [
+      "宽度547px<800"
+     ]
+    },
+    {
+     "file": "10 OLR1过表达促进PPAR核转位\\00 载体构建报告\\01 OLR1-过表达载体\\03 载体图谱.png",
+     "class": "载体图谱",
+     "size": "536x417",
+     "dpi": 0,
+     "flags": [
+      "宽度536px<800"
+     ]
+    }
+   ]
+  }
+ },
+ "findings": [
+  {
+   "severity_hint": "提示",
+   "dimension": "E7 图清单对账",
+   "location": "图清单 → 01 卵巢癌组织与癌旁组织中OLR1及PPAR的表达差异/Western blot检测OLR1蛋白 组织",
+   "issue": "图清单条目无法解析到生成物（目录或指标 sheet 缺失）",
+   "evidence": "dir_ok=True indicator_resolved=False"
+  },
+  {
+   "severity_hint": "提示",
+   "dimension": "E7 图清单对账",
+   "location": "图清单 → 01 卵巢癌组织与癌旁组织中OLR1及PPAR的表达差异/Western blot检测PPAR蛋白 组织",
+   "issue": "图清单条目无法解析到生成物（目录或指标 sheet 缺失）",
+   "evidence": "dir_ok=True indicator_resolved=False"
+  }
+ ],
+ "severity_counts": {
+  "提示": 2
+ }
+}
